@@ -1,0 +1,6 @@
+# 301 redirects for common wrong paths visitors or search engines try
+/about        /             301
+/contact-us   /contact.html 301
+
+# iOS looks for both filenames; serve the same icon for both
+/apple-touch-icon-precomposed.png   /apple-touch-icon.png   200
